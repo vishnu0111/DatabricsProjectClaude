@@ -1,3 +1,3 @@
 # DatabricsProjectClaude
 
-This is for Databricks claude project
+This is for Databricks claude projects
